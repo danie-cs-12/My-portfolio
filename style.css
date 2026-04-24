@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  text-align: center;
+  
+  background: gainsboro;
+  margin: 1px;
+  padding: 1px;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: linear-gradient(90deg, #1e3c72, #1e3865);
+  font-size: 1.5rem;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  box-shadow: 0 0 15px red;
+  justify-content: space-between;
+}
+nav ul {
+  background: #444;
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  transition: transform 0.5s;
+}
+nav ul li {
+  display: inline-block;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+  transition: all 0.5s ease;
+  font-size: 14px;
+ padding: 10px 0;
+  border-bottom: 10px solid transparent;
+}
+ nav ul li a:hover {
+  border-bottom: 5px solid red;
+  border-radius: 50%;
+  color: yellow;
+}
+section {
+  padding: 100px;
+  margin: 20px;
+}
+.home {
+  border: 2px solid;
+  background: green;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 8px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+  box-shadow: 0 2px 4px 4px rgb(0,0,0,0,1);
+}
+.skill {
+  background: red;
+  border: 2px solid;
+padding: 20px;
+margin: 20px;
+box-shadow: 0 4px 8px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.about {
+  border: 2px solid;
+background: pink;
+padding: 20px;
+margin: 20px;
+box-shadow: 0 4px 8px;
+border-radius: 10px;
+transition: transform 0.3s;
+}
+.project {
+  border: 2px solid;
+  background: yellowgreen;
+   padding: 20px;
+   margin: 20px;
+    box-shadow: 0 4px 8px;
+     border-radius: 10px;
+    transition: transform 0.3s;
+}
+.contact {
+  border: 2px solid;
+   background: darkslateblue;
+    padding: 20px;
+   margin: 20px;
+     box-shadow: 0 4px 8px;
+   border-radius: 10px;
+    transition: transform 0.3s;
+}
+h2 {
+  text-align: center;
+  color: black;
+}
+p {
+  text-align: center;
+  font-size: 16px;
+}
+footer {
+  background: pink;
+  color: black;
+  text-align: center;
+  padding: 15px;
+}
